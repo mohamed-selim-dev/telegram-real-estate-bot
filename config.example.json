@@ -1,0 +1,5 @@
+{
+  "token": "PUT-YOUR-BOT-TOKEN-HERE",
+  "admin_chat_id": null,
+  "leads_file": "leads.xlsx"
+}
